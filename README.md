@@ -1,11 +1,11 @@
 # 에이전트가 읽는 문서: 지침 파일·스킬·도구 설명을 쓰고, 검사하고, 고쳐 가는 법
 
-김상기 · v1.0.0
+김상기 · v1.0.1
 
 CLAUDE.md·AGENTS.md 같은 지침 파일, 스킬과 역할 카드, 도구·API 설명처럼 사람이 쓰고 에이전트가 작업할 때마다 다시 읽는 문서를 쓰고, 검사하고, 고쳐 가는 법을 다룹니다. 사례는 원작자 Toby Lee의 [tobyilee/book-writer](https://github.com/tobyilee/book-writer)(MIT)에서 시작한 책 쓰기 하네스 하나입니다.
 
 - [웹에서 읽기](https://ksangki.github.io/agent-docs/)
-- [EPUB 내려받기](https://ksangki.github.io/agent-docs/epub/%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EA%B0%80-%EC%9D%BD%EB%8A%94-%EB%AC%B8%EC%84%9C-v1.0.0.epub)
+- [EPUB 내려받기](https://ksangki.github.io/agent-docs/epub/%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EA%B0%80-%EC%9D%BD%EB%8A%94-%EB%AC%B8%EC%84%9C-v1.0.1.epub)
 - [발표자료](https://ksangki.github.io/agent-docs/presentation/)
 - [소개 영상 (88초)](media/opening.mp4)
 - [요약 발표 영상 (12분, 합성 음성)](media/talk.mp4)
@@ -37,3 +37,6 @@ CLAUDE.md·AGENTS.md 같은 지침 파일, 스킬과 역할 카드, 도구·API 
 ## 만든 방법과 라이선스
 
 책 쓰기 하네스 [book-writer](https://github.com/ksangki/book-writer) v2.4.8의 에이전트들이 원고를 썼고, 자세한 고지는 책의 판권에 있습니다. 책은 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko)입니다.
+
+
+v1.0.1 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/agent-docs/epub/%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EA%B0%80-%EC%9D%BD%EB%8A%94-%EB%AC%B8%EC%84%9C-v1.0.1.epub)
